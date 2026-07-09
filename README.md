@@ -22,8 +22,10 @@ This project focused on building an end-to-end Business Intelligence solution us
 
  
 🧰 Tech Stack
+
  SSAS | SQL Server | Excel (OLAP) | Power BI
 
  
 🧠 Skills
+
  Data Analysis • OLAP • Data Modeling • BI Reporting • Dashboard Design
